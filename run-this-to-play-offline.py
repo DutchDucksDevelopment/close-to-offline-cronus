@@ -1,5 +1,6 @@
 import http.server, os, re
 
+print("Your semi-offline cronus is ready! go to http://localhost:8080 in your browser")
 class H(http.server.SimpleHTTPRequestHandler):
     def end_headers(self):
         self.send_header("Cross-Origin-Opener-Policy", "same-origin")
@@ -49,3 +50,4 @@ class H(http.server.SimpleHTTPRequestHandler):
         return None
 
 http.server.test(HandlerClass=H, port=8080)
+
